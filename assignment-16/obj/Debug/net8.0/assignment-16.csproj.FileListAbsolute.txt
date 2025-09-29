@@ -1,0 +1,14 @@
+E:\web devlopment\c#\assignment-16\assignment-16\bin\Debug\net8.0\assignment-16.exe
+E:\web devlopment\c#\assignment-16\assignment-16\bin\Debug\net8.0\assignment-16.deps.json
+E:\web devlopment\c#\assignment-16\assignment-16\bin\Debug\net8.0\assignment-16.runtimeconfig.json
+E:\web devlopment\c#\assignment-16\assignment-16\bin\Debug\net8.0\assignment-16.dll
+E:\web devlopment\c#\assignment-16\assignment-16\bin\Debug\net8.0\assignment-16.pdb
+E:\web devlopment\c#\assignment-16\assignment-16\obj\Debug\net8.0\assignment-16.GeneratedMSBuildEditorConfig.editorconfig
+E:\web devlopment\c#\assignment-16\assignment-16\obj\Debug\net8.0\assignment-16.AssemblyInfoInputs.cache
+E:\web devlopment\c#\assignment-16\assignment-16\obj\Debug\net8.0\assignment-16.AssemblyInfo.cs
+E:\web devlopment\c#\assignment-16\assignment-16\obj\Debug\net8.0\assignment-16.csproj.CoreCompileInputs.cache
+E:\web devlopment\c#\assignment-16\assignment-16\obj\Debug\net8.0\assignment-16.dll
+E:\web devlopment\c#\assignment-16\assignment-16\obj\Debug\net8.0\refint\assignment-16.dll
+E:\web devlopment\c#\assignment-16\assignment-16\obj\Debug\net8.0\assignment-16.pdb
+E:\web devlopment\c#\assignment-16\assignment-16\obj\Debug\net8.0\assignment-16.genruntimeconfig.cache
+E:\web devlopment\c#\assignment-16\assignment-16\obj\Debug\net8.0\ref\assignment-16.dll
